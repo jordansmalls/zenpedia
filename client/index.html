@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Zenpedia | Wikipedia in Zen Mode</title>
+
+        <meta name="description"
+            content="Wikipedia's reading experience is not the best, so I made it better. Enjoy a beautifully minimal and distraction free reading experience, allowing you to maintain focus and clarity while researching and learning.">
+        <meta name="keywords"
+            content="Wikipedia, Zen Mode, focus, productivity, learning, minimalist, minimal, distraction free, reading, knowledge, research, encyclopedia, information, articles, browser extension, add-on, clean, simple, deep work, concentration, study aid, typography, readability, flow state, better wikipedia reading, eliminate distractions wikipedia, ad-free, free, open-source">
+        <link rel="canonical" href="https://zenpedia.netlify.app">
+
+        <meta property="og:title" content="zenpedia | wikipedia in zen mode">
+        <meta property="og:description"
+            content="Wikipedia's reading experience is not the best, so I made it better. Enjoy a beautifully minimal and distraction free reading experience, allowing you to maintain focus and clarity while researching and learning.">
+
+        <meta property="og:type" content="website">
+        <meta property="og:url" content="https://zenpedia.netlify.app">
+        <meta property="og:image" content="https://zenpedia.netlify.app/preview.png">
+        <meta property="og:site_name" content="Zenpedia">
+
+        <meta name="twitter:card" content="summary_large_image">
+        <meta name="twitter:title" content="zenpedia - wikipedia in zen mode">
+        <meta name="twitter:description"
+            content="distraction free, readable research and learning. the minimalist way to read wikipedia.">
+        <meta name="twitter:image" content="https://zenpedia.netlify.app/preview.png">
+
+        <link rel="icon" href="/favicon.ico">
+        <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+        <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+        <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+        <link rel="manifest" href="/manifest.json">
+
+        <link rel="stylesheet" href="styles.css">
+    </head>
+
+    <body>
+        <div class="contact">
+            <a href="https://www.github.com/jordansmalls/zenpedia" target="_blank">development</a>
+        </div>
+        <div class="container">
+
+            <form id="urlForm">
+                <div class="input-container">
+                    <input type="url" id="wikiUrl" required class="input" placeholder="Paste Wikipedia URL" />
+                </div>
+            </form>
+
+            <small class="input-small">enter a wikipedia URL and submit.</small>
+
+            <main id="article-container"></main>
+
+            <p id="loading-message" class="hidden">Get ready...</p>
+            <p id="error-message" class="hidden"></p>
+        </div>
+
+        <script src="main.js"></script>
+    </body>
+
+</html>
